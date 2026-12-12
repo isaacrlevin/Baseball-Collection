@@ -613,6 +613,18 @@
         "andres-mun-oz-funko-pop.jpg",
         "andres-mun-oz-funko-pop-2.jpg"
       ]
+    },
+    {
+      "id": "kenji-johjima",
+      "name": "Kenji Johjima",
+      "year": "2007",
+      "notes": "",
+      "images": [
+        "kenji-johjima.jpg",
+        "kenji-johjima-2.jpg",
+        "kenji-johjima-3.jpg",
+        "kenji-johjima-4.jpg"
+      ]
     }
   ]
 }
