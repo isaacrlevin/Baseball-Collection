@@ -613,6 +613,18 @@
         "andres-mun-oz-funko-pop.jpg",
         "andres-mun-oz-funko-pop-2.jpg"
       ]
+    },
+    {
+      "id": "raul-iban-ez",
+      "name": "Raul Ibañez",
+      "year": "2007",
+      "notes": "",
+      "images": [
+        "raul-iban-ez.jpg",
+        "raul-iban-ez-2.jpg",
+        "raul-iban-ez-3.jpg",
+        "raul-iban-ez-4.jpg"
+      ]
     }
   ]
 }
